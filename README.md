@@ -1,3 +1,33 @@
+
+   # Financial Analysis & Capital Budgeting Models in Excel
+
+### Executive Summary
+This project demonstrates end-to-end financial modeling and investment evaluation in **Microsoft Excel**. Using core time-value-of-money and capital budgeting functions, the workbook evaluates loan repayment structures, interest front-loading, irregular cash flow valuations, and discount-rate sensitivity to support data-driven borrowing and capital allocation decisions.
+
+---
+
+## 1. Equated Monthly Installment (EMI) Model
+![EMI Formula](EMI%20Formula%5D(slide-1.png).png)
+
+## 2. Loan Amortization & Cumulative Payment Schedule
+![Amortization Schedule](Amortization%20Schedule%5D(slide-2.png).png)
+
+## 3. Term Loan Valuation & Investment NPV Comparison
+![Term Loan and Investment NPV](Term%20Loan%20&%20Investment%20NPV%5D(slide-3.png).png)
+
+## 4. Irregular Cash Flow Valuation (XNPV) & Sensitivity Analysis
+![XNPV and Sensitivity Analysis](XNPV%20&%20Sensitivity%20Analysis%5D(slide-4.png).png)
+
+## 5. Internal Rate of Return (IRR) & Multiple-IRR Scenarios
+![IRR Models](IRR%20&%20MIRR%20Models%5D(slide-5.png).png)
+
+## 6. Modified Internal Rate of Return (MIRR) & Discount Rate Testing
+![Discount Rate and MIRR](Discount%20Rate%20&%20MIRR%5D(slide-6.png).png)
+
+## 7. Project Summary Report
+![Summary Report](Summary%20Report%5D(slide-7.png).png)
+
+---
 ## Key Business Insights
 
 * **Amortization & Interest Front-Loading:** In the ₹1,00,000 short-term loan model (8 months at 16% APR, EMI of ₹13,261.59), interest payments are heavily front-loaded—starting at ₹1,300.00 in Month 1 and dropping to ₹169.94 by Month 8—while principal repayment accelerates over time. Cumulative interest between Months 2 and 3 alone totals ₹2,132.23 (`CUMIPMT`) versus ₹24,352.30 in principal paid (`CUMPRINC`).
